@@ -41,8 +41,8 @@
     "boardCategory": "National Park · Surat Thani",
     "boardTitle": "Khao Sok National Park",
     "boardEn": "KHAO SOK NATIONAL PARK",
-    "plannerTitle": "Today's Weather & Light Windows",
-    "plannerNote": "Live weather at Khao Sok",
+    "plannerTitle": "Daylight planning",
+    "plannerNote": "Approximate local times, not today’s forecast.",
     "liveWeather": "Live weather",
     "loading": "Loading on-site weather…",
     "weatherError": "Weather data unavailable — showing typical reference values",
@@ -51,7 +51,7 @@
     "blueHourLabel": "Blue hour",
     "crowdWarningLabel": "Travel tip",
     "crowdAfter": "Arrive early for calm lake water and morning mist",
-    "lightCaption": "Times computed from Khao Sok's real coordinates",
+    "lightCaption": "Approximate local times, not today’s forecast.",
     "coordsLabel": "Khao Sok National Park · Surat Thani",
     "defaultTemp": "29°",
     "defaultCond": "Humid / showers",
@@ -380,130 +380,11 @@
     "officialNote": "For official updates and regional tourism information, visit"
   },
   "weather": {
-    "label": "Live weather",
-    "heading": "Weather & what to do about it",
-    "lead": "Built from live conditions at Khao Sok, we skip the numbers and tell you what to wear, what to do today and what to pack.",
-    "loading": "Loading live weather…",
-    "unavailable": "Weather data is temporarily unavailable — please double-check before you set off.",
-    "updatedPrefix": "Updated",
-    "nowTitle": "Right now",
-    "feels": "Feels like",
-    "humidity": "Humidity",
-    "wind": "Wind",
-    "rainChance": "Rain chance",
-    "uv": "UV",
-    "uvLevels": { "low": "Low", "moderate": "Moderate", "high": "High", "veryHigh": "Very high", "extreme": "Extreme" },
-    "beaufort": "",
-    "mtnTitle": "Ridge reference (~800 m)",
-    "mtnTemp": "~{t}°C up on the ridge",
-    "mtnDiff": "about {d}°C cooler than the lake",
-    "alertTitle": "Weather alerts & safety risks",
-    "alertNone": "No weather warnings — plans can go ahead as usual",
-    "alertNote": "Risks are derived automatically from live data for planning only. For official warnings, follow the Thai Meteorological Department (TMD).",
-    "adviceTitle": "Today's advice",
-    "groups": { "outfit": "What to wear", "plan": "How to plan", "pack": "What to pack" },
-    "groupEmpty": {
-      "outfit": "Rainforest basics: light, breathable layers plus a thin jacket",
-      "plan": "Regular plans are fine — forest trails stay slippery",
-      "pack": "Drinking water, insect repellent, rain gear"
-    },
-    "sceneTitle": "Where you're going",
-    "sceneNote": "Khao Sok is mostly lake, limestone ridge and rainforest trail — here's how each is affected today.",
-    "scenes": {
-      "lake": {
-        "name": "Cheow Lan Lake · boats & raft houses",
-        "ok": "Calm water — great for long-tail boat trips and a night on a raft house.",
-        "caution": "Boat departures may be delayed or cancelled; confirm with your operator first.",
-        "stop": "Skip the lake today — long-tail boats are likely suspended."
-      },
-      "hike": {
-        "name": "Limestone ridge · viewpoints",
-        "ok": "Clear views — a good day to climb for the mist and the panorama.",
-        "caution": "Windy and slippery rock up top; take extra care and add a layer.",
-        "stop": "High risk of lightning and flash flooding — stay off the summit and out of gorges."
-      },
-      "forest": {
-        "name": "Rainforest trail · waterfalls",
-        "ok": "Cool shade — ideal for trails, birdwatching and hunting for Rafflesia.",
-        "caution": "Slippery trail with active leeches and mosquitoes; wear long trousers and socks.",
-        "stop": "Streams rise fast in heavy rain — stay out of the waterfall and valley trails."
-      }
-    },
-    "forecastTitle": "Next 7 days",
-    "today": "Today",
-    "rainShort": "Rain",
-    "source": "Data: Open-Meteo free public API · Coordinates 8.9333, 98.5167",
-    "advice": {
-      "rain60": {
-        "outfit": "Rain is likely — bring rain gear and wear quick-dry clothing.",
-        "plan": "Prioritise indoor or sheltered plans; postpone forest hikes and lake cruises.",
-        "pack": "Umbrella / rain jacket"
-      },
-      "drizzle": {
-        "outfit": "Light rain — surfaces are slick, so watch your footing.",
-        "plan": "Outdoor activities will be less enjoyable; slow down on boardwalks and steps.",
-        "pack": "Folding umbrella, grippy shoes"
-      },
-      "rainHeavy": {
-        "risk": "Heavy rainfall — avoid valleys, low ground and fast-rising streams.",
-        "outfit": "Wear a waterproof shell; skip cotton that soaks and clings.",
-        "plan": "Not a day for outdoor activities — boats and cable cars may be suspended; switch to indoor or vehicle-based plans.",
-        "pack": "Rain poncho (no long umbrellas in wind), dry bag"
-      },
-      "thunder": {
-        "risk": "Lightning risk — never swim on the lake, stand on summits or shelter under trees.",
-        "outfit": "Take a waterproof shell and leave metal jewellery behind.",
-        "plan": "Water activities and cave tours are likely closed; move to indoor activities.",
-        "pack": "Rain poncho, dry bag"
-      },
-      "wind56": {
-        "plan": "Lake cruises and some open-air activities may be suspended.",
-        "pack": "Windproof jacket; hats will fly off, and loose long dresses are a bad idea."
-      },
-      "wind7": {
-        "risk": "Strong wind — keep away from billboards, shoreline rocks and dead trees.",
-        "plan": "Outdoor and lake activities will most likely be closed; rescheduling is safer.",
-        "pack": "Windproof jacket"
-      },
-      "hot": {
-        "outfit": "Hot — avoid heading out at midday and choose light, breathable clothing.",
-        "plan": "Shorten outdoor time and move hiking to early morning or late afternoon.",
-        "pack": "Sunscreen, plenty of water, heat relief basics"
-      },
-      "uv": {
-        "plan": "Stay in the shade or indoors around midday rather than lingering in the sun.",
-        "pack": "Sunscreen, sunglasses, sun hat"
-      },
-      "uvExtreme": {
-        "risk": "Extreme UV — exposed skin can burn within 20 minutes.",
-        "plan": "Avoid long exposure between 11:00 and 15:00."
-      },
-      "tempDiff": { "outfit": "Big day–night temperature swing — pack a jacket you can add or remove." },
-      "cold": { "outfit": "Chilly — dress warmly and keep your core covered.", "pack": "Thick jacket, scarf" },
-      "humid": {
-        "outfit": "Hot and humid — quick-dry, breathable fabrics feel far better.",
-        "plan": "",
-        "pack": "Electrolyte drinks, insect repellent"
-      },
-      "sunny": { "plan": "Clear skies — excellent for outdoor exploring and for sunrise or sunset views." },
-      "cloudy": { "plan": "Soft, even light — great for photos and for spending hours outdoors." },
-      "fog": {
-        "risk": "Low visibility — lake boats and flights are prone to delays.",
-        "plan": "Not a day for mountain or lake views; keep your schedule flexible.",
-        "pack": "Face mask"
-      },
-      "wetTrail": {
-        "plan": "After rain the trail is slick and leeches are active — long trousers, long socks, slow steps.",
-        "pack": "Insect repellent, long socks, grippy hiking shoes"
-      }
-    },
-    "codes": {
-      "0": "Clear", "1": "Mostly clear", "2": "Partly cloudy", "3": "Overcast",
-      "45": "Fog", "48": "Freezing fog", "51": "Light drizzle", "53": "Drizzle", "55": "Heavy drizzle",
-      "61": "Light rain", "63": "Rain", "65": "Heavy rain",
-      "80": "Rain showers", "81": "Heavy showers", "82": "Violent showers",
-      "95": "Thunderstorm", "96": "Thunderstorm with hail", "99": "Severe thunderstorm", "other": "Cloudy with rain"
-    }
+    "label": "Thai Meteorological Department (TMD)",
+    "heading": "Surat Thani weather forecast",
+    "intro": "Check the provincial forecast and weather warnings before heading to Cheow Lan Lake. Confirm boat departures with your operator.",
+    "forecast": "Provincial forecast",
+    "warning": "Official weather warnings"
   },
   "footer": {
     "brand": {
@@ -532,7 +413,7 @@
     "cookies": "Cookies",
     "disclaimerLead": "This site is not affiliated with any government body or the park's operator",
     "unofficial": "An independent resource maintained by volunteers",
-    "dataSource": "Weather: Open-Meteo · Coordinates: 8.9333, 98.5167",
+    "dataSource": "Thai Meteorological Department (TMD)",
     "imageRights": "Image rights: all images displayed on this site remain the property and copyright of their original photographers.",
     "copyright": "© 2026 Khao Sok National Park Info Station. All rights reserved."
   },
@@ -546,7 +427,7 @@
       { "text": "Photo sources include the Tourism Thailand (TAT) public image library and visitor-contributed open-licensed works." }
     ],
     "factTitle": "Data & facts",
-    "factText": "Attraction and history information is referenced from official sources — the Department of National Parks, Wildlife and Plant Conservation (DNP) and Tourism Thailand (TAT). Weather and daylight data come from the free Open-Meteo API.",
+    "factText": "Attraction and history information is referenced from official sources — the Department of National Parks, Wildlife and Plant Conservation (DNP) and Tourism Thailand (TAT). Forecast and warning links go to the Thai Meteorological Department. Daylight times are approximate.",
     "correctionTitle": "Found a mistake? Let us know",
     "correctionText": "We strive for accuracy, but entrance fees and opening hours may change. If you spot any error, email us so we can fix it for every traveller.",
     "correctionCta": "Email a correction",
