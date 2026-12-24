@@ -1,4 +1,5 @@
 ---
+import AdSenseVerification from '../components/AdSenseVerification.astro';
 import '../styles/global.css';
 import { siteConfig } from '../config';
 import { defaultLang, htmlLang, languagesList, type Lang } from '../i18n/ui';
@@ -166,6 +167,7 @@ const jsonLd: Record<string, any>[] = [
 <!doctype html>
 <html lang={htmlLang[lang]}>
   <head>
+  <AdSenseVerification />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0d2a2e" />

@@ -348,7 +348,7 @@
     "ratingSource": "评分与评价数引用来源：Google 地图「考索国家公园」商家页面的用户评价（2026 年 10 月同步）。本站非评价发布方，评分仅作展示。",
     "ratingSourceLabel": "查看 Google 地图原始评价",
     "disclaimer": "评价同步自 Google 地图用户评价，同步时间 2026 年 10 月；版权归原作者与 Google 地图所有。",
-    "declaration": "作为非盈利科普站点，我们如实呈现亮点与注意事项",
+    "declaration": "作为独立科普站点，我们如实呈现亮点与注意事项",
     "featured": [
       { "text": "日出时分的湖泊不真实——雾气、峰林与彻底的宁静，是我们泰国之行的亮点。", "source": "—— 整理自 Google Maps" },
       { "text": "夜间观察看到了长臂猿和许多鸟类，雨林让人感到真正的古老。", "source": "—— 整理自 Google Maps" }
@@ -389,7 +389,7 @@
   "footer": {
     "brand": {
       "name": "考索国家公园",
-      "tagline": "非盈利的保育与旅游科普站点"
+      "tagline": "独立的保育与旅游科普站点"
     },
     "about": "本站无偿分享考索国家公园的知识与历史，无任何商业利益",
     "navTitle": "菜单",
@@ -420,7 +420,7 @@
   "sources": {
     "label": "资料来源",
     "heading": "资料来源与图片授权",
-    "intro": "本站为非盈利科普站点，内容整理自公开资料，照片采用知识共享（CC）授权。版权归原作者所有，如有遗漏或错误欢迎指正。",
+    "intro": "本站为独立科普站点，内容整理自公开资料，照片采用知识共享（CC）授权。版权归原作者所有，如有遗漏或错误欢迎指正。",
     "photoTitle": "图片授权",
     "photoItems": [
       { "text": "本相册照片依 CC BY / CC BY-SA 等知识共享许可使用。", "url": "https://creativecommons.org/licenses/", "linkLabel": "了解 CC 许可" },

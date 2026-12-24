@@ -348,7 +348,7 @@
     "ratingSource": "Rating and review count are quoted from user reviews on the Google Maps listing for Khao Sok National Park (synced October 2026). This site is not the publisher of these reviews; the rating is shown for reference only.",
     "ratingSourceLabel": "View the original reviews on Google Maps",
     "disclaimer": "Reviews are synced from Google Maps user reviews, synced October 2026; copyright belongs to the original authors and Google Maps.",
-    "declaration": "As a non-profit educational site, we present both highlights and cautions honestly",
+    "declaration": "As an independent educational site, we present both highlights and cautions honestly",
     "featured": [
       { "text": "The lake at sunrise is unreal — mist, karsts and total silence. A highlight of our Thailand trip.", "source": "— Summarised from Google Maps" },
       { "text": "Our night safari spotted gibbons and so many birds. The rainforest feels truly ancient.", "source": "— Summarised from Google Maps" }
@@ -389,7 +389,7 @@
   "footer": {
     "brand": {
       "name": "Khao Sok National Park",
-      "tagline": "A non-profit conservation & travel info station"
+      "tagline": "An independent conservation & travel info station"
     },
     "about": "This site shares knowledge and history about Khao Sok National Park, with no commercial interest",
     "navTitle": "Menu",
@@ -420,7 +420,7 @@
   "sources": {
     "label": "Sources",
     "heading": "Sources & Photo Licensing",
-    "intro": "This site is a non-profit educational project. Content is compiled from public sources and photos are used under Creative Commons (CC) licences; copyright belongs to the original authors. Corrections are always welcome.",
+    "intro": "This site is an independent educational project. Content is compiled from public sources and photos are used under Creative Commons (CC) licences; copyright belongs to the original authors. Corrections are always welcome.",
     "photoTitle": "Photo licensing",
     "photoItems": [
       { "text": "Gallery photos are used under CC BY / CC BY-SA and other Creative Commons licences.", "url": "https://creativecommons.org/licenses/", "linkLabel": "View CC licences" },
